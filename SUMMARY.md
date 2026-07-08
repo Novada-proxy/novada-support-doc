@@ -112,7 +112,7 @@
     spec:
       ref:
         kind: openapi
-        spec: 2671-proxy-cn-1
+        spec: 202607081754-proxy-cn-1
   ```
 
 ## 数据采集API
