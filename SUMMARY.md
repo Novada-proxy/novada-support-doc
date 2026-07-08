@@ -60,6 +60,17 @@
     spec:
       ref:
         kind: openapi
+        spec: 260527-2-cn-001
+  ```
+* ```yaml
+  type: builtin:openapi
+  props:
+    models: false
+    downloadLink: false
+  dependencies:
+    spec:
+      ref:
+        kind: openapi
         spec: 260527-1-cn-001
   ```
 * [抓取套餐](apisold2/zhua-qu-tao-can/README.md)
@@ -86,17 +97,6 @@
           spec: capture-unblocker-20260526
     ```
   * [Scraper API](apisold2/zhua-qu-tao-can/scraper-api.md)
-* ```yaml
-  type: builtin:openapi
-  props:
-    models: false
-    downloadLink: false
-  dependencies:
-    spec:
-      ref:
-        kind: openapi
-        spec: 260527-2-cn-001
-  ```
 * [错误码](apisold2/cuo-wu-ma.md)
 * [限流](apisold2/xian-liu.md)
 
@@ -112,7 +112,7 @@
     spec:
       ref:
         kind: openapi
-        spec: 202607081754-proxy-cn-1
+        spec: 2671-proxy-cn-1
   ```
 
 ## 数据采集API
