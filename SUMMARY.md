@@ -107,11 +107,12 @@
   props:
     models: false
     downloadLink: false
+    grouping: by-tag
   dependencies:
     spec:
       ref:
         kind: openapi
-        spec: 2663-proxy-cn-5
+        spec: 202607081754-proxy-cn-1
   ```
 
 ## 数据采集API
