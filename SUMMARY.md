@@ -127,7 +127,7 @@
     spec:
       ref:
         kind: openapi
-        spec: capture-common-cn-20260623-1121
+        spec: capture-common-cn-20260713-1
   ```
 * [Scraper API](shu-ju-cai-ji-api/scraper-api.md)
 * ```yaml
