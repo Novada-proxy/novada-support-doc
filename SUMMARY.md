@@ -5,6 +5,7 @@
 * [概览](README.md)
 * [快速开始](kai-shi/kuai-su-kai-shi.md)
 * [认证](kai-shi/ren-zheng.md)
+* [SDKs](kai-shi/sdks.md)
 
 ***
 
